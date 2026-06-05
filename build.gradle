@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+
+    // Rest Assured
+    implementation 'io.rest-assured:rest-assured:5.4.0'
+
+    // TestNG
+    implementation 'org.testng:testng:7.9.0'
+
+    // JSON
+    implementation 'org.json:json:20240303'
+
+    // Apache POI (Excel)
+    implementation 'org.apache.poi:poi:5.2.5'
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
+}
+
+test {
+    useTestNG()
+}
